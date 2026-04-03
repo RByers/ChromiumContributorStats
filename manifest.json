@@ -11,7 +11,8 @@
   "content_scripts": [
     {
       "matches": ["https://chromium-review.googlesource.com/*"],
-      "js": ["content.js"]
+      "js": ["content.js"],
+      "world": "MAIN"
     }
   ]
 }
